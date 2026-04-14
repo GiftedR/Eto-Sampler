@@ -5,6 +5,18 @@
 			"type": "dotnet",
 			"request": "launch",
 			"projectPath": "${workspaceFolder}/Test.Gtk/Test.Gtk.csproj"
+		},
+		{
+			"name": "Eto Windows Debug",
+			"type": "dotnet",
+			"request": "launch",
+			"projectPath": "${workspaceFolder}/Test.Wpf/Test.Wpf.csproj"
+		},
+		{
+			"name": "Eto Mac Debug",
+			"type": "dotnet",
+			"request": "launch",
+			"projectPath": "${workspaceFolder}/Test.Mac/Test.Mac.csproj"
 		}
 	]
 }
