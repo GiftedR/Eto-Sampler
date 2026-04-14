@@ -1,0 +1,10 @@
+{
+	"configurations": [
+		{
+			"name": "Eto Linux Debug",
+			"type": "dotnet",
+			"request": "launch",
+			"projectPath": "${workspaceFolder}/Test.Gtk/Test.Gtk.csproj"
+		}
+	]
+}

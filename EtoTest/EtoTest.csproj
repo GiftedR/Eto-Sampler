@@ -1,0 +1,27 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+	<PropertyGroup>
+		<TargetFrameworks>net10.0;</TargetFrameworks>
+		<AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+		<DefineConstants>$(DefineConstants);PCL</DefineConstants>
+		<UseWpf Condition="$(TargetFramework) == 'net8.0-windows'">true</UseWpf>
+	</PropertyGroup>
+	
+	<PropertyGroup>
+		<Title>Eto Test Application</Title>
+		<Description>An example application and Unit Tests for Eto.Forms.</Description>
+	</PropertyGroup>
+
+	<ItemGroup>
+		<EmbeddedResource Include="Images\*" />
+	</ItemGroup>
+
+	<ItemGroup>
+		<PackageReference Include="Eto.Forms" Version="2.11.0" />
+	</ItemGroup>
+	<ItemGroup>
+		<None Remove="Images\*" />
+	</ItemGroup>
+	<ItemGroup>
+		<Service Include="{82a7f48d-3b50-4b1e-b82e-3ada8210c358}" />
+	</ItemGroup>
+</Project>
